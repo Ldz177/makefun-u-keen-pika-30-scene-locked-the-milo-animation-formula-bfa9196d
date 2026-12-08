@@ -1,0 +1,7 @@
+MILO ANIMATION FORMULA — parameter tables. Only the SCENE row changes per shot.
+
+CHARACTER (verbatim, every scene): Milo, small orange tabby, cream belly, green eyes, red knitted scarf, round head, body 2x head height. BANNED: stripe change, collar, second cat, hands.
+SCENE: S1 Rainy street: Milo trots wet cobblestones, neon blurred, shakes rain off. Cold blue, eye-level, dolly-in. | S2 Lantern stall: Milo noses an unlit paper lantern in a dark alley; it flickers. First amber. | S3 The glow: lantern ignites, gold floods street, rain turns gold sparks; Milo looks up, amber in eyes. Wide, hold 3s.
+SOUND (all scenes): rain -18dB; 72BPM A-minor piano+strings, same 8-bar loop; lantern hum 120Hz -24dB from S2; female narrator, slow.
+SETTINGS: Midjourney v6.1 stills seed 7, 16:9; Runway Gen-4 1280x720 24fps CFG 7, 50 steps, seed 7; Resolve teal/amber LUT; Audacity; CapCut. QC: scarf, eyes, hum, seed.
+Rain never stops — only its colour changes.

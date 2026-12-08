@@ -1,0 +1,7 @@
+STORYBOARD FORMULA — Milo the Orange Cat and the Rain Lantern
+
+PANEL 1 — FIRST RAINY STREET. Wide, eye-level. Milo, small orange tabby, cream belly, green eyes, red knitted scarf, round head, body 2x head height, trots wet cobblestones; neon blurs behind him; he shakes rain off. Cold blue. Slow dolly-in.
+PANEL 2 — THE LANTERN. Medium close-up. Same Milo, same scarf. He noses an unlit paper lantern in a dark alley stall; it flickers once. First amber.
+PANEL 3 — THE GLOW. Wide, hold 3s. The lantern ignites; gold floods the street, rain turns to gold sparks. Milo looks up, amber in his eyes. Reversal: rain never stops — the light only changes what it means.
+SOUND: rain -18dB; 72BPM A-minor piano+strings, same 8-bar loop; lantern hum 120Hz -24dB from panel 2; female narrator, slow.
+TOOLS: Midjourney v6.1 stills seed 7, 16:9; Runway Gen-4 1280x720 24fps CFG 7, 50 steps, seed 7; Resolve teal/amber LUT; Audacity; CapCut. QC: scarf, eyes, hum, seed.

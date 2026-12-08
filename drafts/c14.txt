@@ -1,0 +1,10 @@
+MILO THE ORANGE CAT AND THE RAIN LANTERN — colour and light first.
+
+VISUAL LOCK: S1 is 90% blue, 10% amber; S2 is 50/50; S3 is 90% amber, 10% blue. Blue to gold is the story told in light.
+LOCK: "Milo, small orange tabby, cream belly, green eyes, red knitted scarf, round head, body 2x head height." No stripe change, collar, second cat, hands.
+S1 Rainy street: Milo trots wet cobblestones, neon blurred, shakes rain off. Cold blue, eye-level, dolly-in.
+S2 Lantern stall: Milo noses an unlit paper lantern in a dark alley; it flickers. First amber.
+S3 The glow: lantern ignites, gold floods street, rain turns gold sparks; Milo looks up, amber in eyes. Wide, hold 3s.
+SOUND: rain -18dB; 72BPM A-minor piano+strings; lantern hum 120Hz -24dB from S2; female narrator, slow.
+TOOLS: Midjourney v6.1 stills seed 7, 16:9; Runway Gen-4 1280x720 24fps CFG 7, 50 steps, seed 7; Resolve teal/amber LUT; Audacity; CapCut. QC: scarf, eyes, hum, seed.
+Rain never stops — only its colour changes.
